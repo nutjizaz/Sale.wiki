@@ -3,6 +3,11 @@
 Method:GET
 URL:http://venus.nopadol.com:9000/login?usercode=liverbee&password=1234&appid=1
 ```
+* ครั้งแรก
+![image](https://github.com/nutjizaz/Sale/blob/master/buglogin1.png)
+
+* ครั้งที่สอง
+![image](https://github.com/nutjizaz/Sale/blob/master/buglogin2.png)
 
 ## API insert ต้อง insert 2 ครั้งถึงข้อมูลจะเข้า (เป็นตลอดที่ส่งค่า)
 ```
