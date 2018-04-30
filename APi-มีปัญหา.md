@@ -9,6 +9,17 @@ URL:http://venus.nopadol.com:9000/login?usercode=liverbee&password=1234&appid=1
 * ครั้งที่สอง
 ![image](https://github.com/nutjizaz/Sale/blob/master/buglogin2.png)
 
+## API ประเภทเอกสาร ต้อง get 2 ครั้งข้อมูลจะขึ้น (นานๆเป็นที)
+```
+Method:GET
+URL: http://venus.nopadol.com:3000/saleorders/search?access_token=&doc_type=2&keyword= 
+```
+* ครั้งแรก
+![image](https://github.com/nutjizaz/Sale/blob/master/bugdoctype1.png)
+
+* ครั้งที่สอง
+![image](https://github.com/nutjizaz/Sale/blob/master/bugdoctype2.png)
+
 ## API insert ต้อง insert 2 ครั้งถึงข้อมูลจะเข้า (เป็นตลอดที่ส่งค่า)
 ```
 Method:POST
