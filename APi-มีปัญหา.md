@@ -32,3 +32,25 @@ Data:{"doc_no":"S01-QHV6104-0020","doc_date":"","cust":{"ar_id":1327094,"ar_code
 
 * ครั้งที่สอง
 ![image](https://github.com/nutjizaz/Sale/blob/master/bugsale2.png)
+
+## ปัญหา อนุมัติใบสั่งขายไม่สำเร็จ is_confirm เท่ากับ 0 ( is_confirm ต้องเท่ากับ 1 )
+```
+Method:PUT
+URL:http://venus.nopadol.com:3000/quotation/approve
+```
+* รูปประกอบ 1 (ก่อนส่งค่า)
+![image](https://github.com/nutjizaz/Sale/blob/master/confirm1.png)
+
+* รูปประกอบ 2 (หลังส่งค่า) (API ดูค่าทั้งหมด ของใบเสนอราคา method:GET URL:http://venus.nopadol.com:3000/saleorders/search?access_token=&doc_type=2&keyword=)
+![image](https://github.com/nutjizaz/Sale/blob/master/confirm2.png)
+
+## ปัญหา ยกเลิกใบสั่งขายไม่สำเร็จ is_cancel เท่ากับ 0 ( is_cancel ต้องเท่ากับ 1 )
+```
+Method:PUT
+URL:http://venus.nopadol.com:3000/quotation/approve
+```
+* รูปประกอบ 1 (ก่อนส่งค่า)
+![image](https://github.com/nutjizaz/Sale/blob/master/cancel1.png)
+
+* รูปประกอบ 2 (หลังส่งค่า) (API ดูค่าทั้งหมด ของใบสั่งขาย method:GET URL:http://venus.nopadol.com:3000/saleorders/search?access_token=&doc_type=2&keyword=)
+![image](https://github.com/nutjizaz/Sale/blob/master/cancel2.png)
