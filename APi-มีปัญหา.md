@@ -1,4 +1,4 @@
-## API login ต้อง login 2 ครั้ง ถึงจะ login ได้ (นานๆเป็นที)
+## 1. API login ต้อง login 2 ครั้ง ถึงจะ login ได้ (นานๆเป็นที)
 ```
 Method:GET
 URL:http://venus.nopadol.com:9000/login?usercode=liverbee&password=1234&appid=1
@@ -9,7 +9,7 @@ URL:http://venus.nopadol.com:9000/login?usercode=liverbee&password=1234&appid=1
 * ครั้งที่สอง
 ![image](https://github.com/nutjizaz/Sale/blob/master/buglogin2.png)
 
-## API ประเภทเอกสาร ต้อง get 2 ครั้งข้อมูลถึงจะแสดง (นานๆเป็นที)
+## 2. API ประเภทเอกสาร ต้อง get 2 ครั้งข้อมูลถึงจะแสดง (นานๆเป็นที)
 ```
 Method:GET
 URL: http://venus.nopadol.com:3000/saleorders/search?access_token=&doc_type=2&keyword= 
@@ -20,7 +20,7 @@ URL: http://venus.nopadol.com:3000/saleorders/search?access_token=&doc_type=2&ke
 * ครั้งที่สอง
 ![image](https://github.com/nutjizaz/Sale/blob/master/bugdoctype2.png)
 
-## API insert ต้อง insert 2 ครั้งถึงข้อมูลจะเข้า (เป็นตลอดที่ส่งค่า)
+## 3. API insert ต้อง insert 2 ครั้งถึงข้อมูลจะเข้า (เป็นตลอดที่ส่งค่า)
 ```
 Method:POST
 URL:http://venus.nopadol.com:3000/quotation
@@ -33,7 +33,7 @@ Data:{"doc_no":"S01-QHV6104-0020","doc_date":"","cust":{"ar_id":1327094,"ar_code
 * ครั้งที่สอง
 ![image](https://github.com/nutjizaz/Sale/blob/master/bugsale2.png)
 
-## ปัญหา อนุมัติใบสั่งขายไม่สำเร็จ is_confirm เท่ากับ 0 ( is_confirm ต้องเท่ากับ 1 )
+## 4. ปัญหา อนุมัติใบสั่งขายไม่สำเร็จ is_confirm เท่ากับ 0 ( is_confirm ต้องเท่ากับ 1 )
 ```
 Method:PUT
 URL:http://venus.nopadol.com:3000/quotation/approve
@@ -45,7 +45,7 @@ Data:{"id":128,"is_confirm":1,"approve_id":2,"approve_code":"liverBee","approve_
 * รูปประกอบ 2 (หลังส่งค่า) (API ดูค่าทั้งหมด ของใบเสนอราคา method:GET URL:http://venus.nopadol.com:3000/saleorders/search?access_token=&doc_type=2&keyword=)
 ![image](https://github.com/nutjizaz/Sale/blob/master/confirm2.png)
 
-## ปัญหา ยกเลิกใบสั่งขายไม่สำเร็จ is_cancel เท่ากับ 0 ( is_cancel ต้องเท่ากับ 1 )
+## 5. ปัญหา ยกเลิกใบสั่งขายไม่สำเร็จ is_cancel เท่ากับ 0 ( is_cancel ต้องเท่ากับ 1 )
 ```
 Method:PUT
 URL:http://venus.nopadol.com:3000/quotation/approve
