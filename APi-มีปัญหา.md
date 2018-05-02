@@ -37,6 +37,7 @@ Data:{"doc_no":"S01-QHV6104-0020","doc_date":"","cust":{"ar_id":1327094,"ar_code
 ```
 Method:PUT
 URL:http://venus.nopadol.com:3000/quotation/approve
+Data:{"id":128,"is_confirm":1,"approve_id":2,"approve_code":"liverBee","approve_date_time":""}
 ```
 * รูปประกอบ 1 (ก่อนส่งค่า)
 ![image](https://github.com/nutjizaz/Sale/blob/master/confirm1.png)
@@ -48,6 +49,7 @@ URL:http://venus.nopadol.com:3000/quotation/approve
 ```
 Method:PUT
 URL:http://venus.nopadol.com:3000/quotation/approve
+Data:{"id":128,"is_cancel":1,"cancel_id":2,"cancel_code":"liverBee","cancel_date_time":""}
 ```
 * รูปประกอบ 1 (ก่อนส่งค่า)
 ![image](https://github.com/nutjizaz/Sale/blob/master/cancel1.png)
