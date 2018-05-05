@@ -664,3 +664,238 @@ Response : {
     "data": ""
 }
 ```
+
+## API รายละเอียดของใบเสนอราคา
+
+```
+Url: http://venus.nopadol.com:3000
+Path : /quotation?access_token=&doc_no=S01-QHV6105-0010
+Method : GET
+Response : {
+    "status": "success",
+    "data": {
+        "id": 244,
+        "doc_no": "S01-QHV6105-0010",
+        "doc_date": "2018-05-04T00:00:00Z",
+        "bill_type": 0,
+        "cust": {
+            "ar_id": 1327094,
+            "ar_code": " A17105",
+            "ar_name": "คุณภธิณ ฉายประดิษฐ์",
+            "ar_bill_address": "67/105 ม.3  ต.สันกำแพง อ.สันกำแพง จ.เชียงใหม่ 50130",
+            "ar_telephone": "081-9571859"
+        },
+        "sale": {
+            "sale_id": 90514,
+            "sale_code": "00",
+            "sale_name": "นายเสือ"
+        },
+        "depart_code": "",
+        "ref_no": "",
+        "tax_type": 1,
+        "is_confirm": 0,
+        "bill_status": 0,
+        "credit_day": 1,
+        "due_date": "2018-04-28T00:00:00Z",
+        "expire_day": 7,
+        "expire_date": "2018-05-04T00:00:00Z",
+        "delivery_day": 7,
+        "delivery_date": "2018-05-04T00:00:00Z",
+        "validity": 7,
+        "customer_assert": 1,
+        "assert_status": 0,
+        "contract_id": 0,
+        "contract_code": "",
+        "is_condition_send": 0,
+        "my_description": "555|556",
+        "sum_item_amount": 2240,
+        "dis_count_word": "0.00",
+        "dis_count_amount": 0,
+        "after_discount_amount": 2240,
+        "before_tax_amount": 2093.46,
+        "tax_amount": 146.54,
+        "total_amount": 2240,
+        "net_amount": 0,
+        "tax_rate": 0,
+        "approve_id": 0,
+        "approve_code": "",
+        "approve_date_time": "",
+        "project_id": 0,
+        "project_code": "",
+        "allocate_id": 0,
+        "allocate_code": "",
+        "is_cancel": 0,
+        "job_id": "",
+        "creator_id": 0,
+        "creator_code": "",
+        "create_date_time": "",
+        "editor_id": 0,
+        "editor_code": "",
+        "edit_date_time": "",
+        "subs": [
+            {
+                "id": 697,
+                "quotation_id": 244,
+                "doc_no": "S01-QHV6105-0010",
+                "doc_date": "2018-05-04T00:00:00Z",
+                "ar_id": 1327094,
+                "sale_id": 90514,
+                "item_id": 643,
+                "item_code": "0201105",
+                "item_name": "สีน้ำมัน TOA F-1105 กล. Autumn Rose",
+                "wh_code": "S1-A",
+                "shelf_code": "-",
+                "qty": 1,
+                "remain_qty": 1,
+                "price": 525,
+                "dis_count_word_sub": "0.00",
+                "unit_code": "แกลลอน",
+                "item_amount": 525,
+                "is_cancel": 0,
+                "packing_rate_1": 0,
+                "packing_rate_2": 0,
+                "line_number": 1
+            },
+            {
+                "id": 698,
+                "quotation_id": 244,
+                "doc_no": "S01-QHV6105-0010",
+                "doc_date": "2018-05-04T00:00:00Z",
+                "ar_id": 1327094,
+                "sale_id": 90514,
+                "item_id": 46659,
+                "item_code": "0001777",
+                "item_name": "สีสำหรับทาฝ้าเพดาน TOA ชิลด์ วัน E-777 (สีขาว)   ถัง",
+                "wh_code": "S1-B",
+                "shelf_code": "-",
+                "qty": 1,
+                "remain_qty": 1,
+                "price": 1700,
+                "dis_count_word_sub": "0.00",
+                "unit_code": "ถัง",
+                "item_amount": 1700,
+                "is_cancel": 0,
+                "packing_rate_1": 0,
+                "packing_rate_2": 0,
+                "line_number": 2
+            },
+            {
+                "id": 696,
+                "quotation_id": 244,
+                "doc_no": "S01-QHV6105-0010",
+                "doc_date": "2018-05-04T00:00:00Z",
+                "ar_id": 1327094,
+                "sale_id": 90514,
+                "item_id": 163151,
+                "item_code": "[P]2102011",
+                "item_name": "ครอบมุมลอนเล็ก (ช้าง) 15 องศา สีขาวDMG",
+                "wh_code": "S1-A",
+                "shelf_code": "-",
+                "qty": 1,
+                "remain_qty": 1,
+                "price": 15,
+                "dis_count_word_sub": "0.00",
+                "unit_code": "แผ่น",
+                "item_amount": 15,
+                "is_cancel": 0,
+                "packing_rate_1": 0,
+                "packing_rate_2": 0,
+                "line_number": 0
+            }
+        ]
+    }
+}
+```
+## API แสดงรายละเอียดของสินค้า
+
+```
+Url: http://venus.nopadol.com:8000
+Path : /item?access_token=&bill_type=-1&ar_code=0&isCon=undefined&vatType=0&keyword=[P]2102011
+Method : GET
+Response : {
+    "status": "success",
+    "data": {
+        "id": 163151,
+        "item_code": "[P]2102011",
+        "item_name": "ครอบมุมลอนเล็ก (ช้าง) 15 องศา สีขาวDMG",
+        "unit_code": "แผ่น",
+        "stock_qty": 2,
+        "stock_list": [
+            {
+                "qty": 5,
+                "unit_code": "แผ่น",
+                "wh_code": "S1-A",
+                "shelf_code": "-"
+            }
+        ],
+        "units": [
+            {
+                "unit_id": 4627563,
+                "unit_code": "แผ่น",
+                "unit_name": "แผ่น",
+                "packing_rate": 1,
+                "price": 15
+            }
+        ],
+        "so_qty": 0,
+        "ro_qty": 0,
+        "po_qty": 0,
+        "my_grade": "-",
+        "comm": 0,
+        "img_profile": "",
+        "price_list": [
+            {
+                "sale_type": 0,
+                "unit": "แผ่น",
+                "tax_type": 1,
+                "sale_price_1": 15,
+                "sale_price_2": 15,
+                "sale_price_3": 0,
+                "sale_price_4": 0,
+                "transport_type": 0,
+                "from_qty": 1,
+                "to_qty": 99999
+            },
+            {
+                "sale_type": 1,
+                "unit": "แผ่น",
+                "tax_type": 1,
+                "sale_price_1": 15,
+                "sale_price_2": 15,
+                "sale_price_3": 0,
+                "sale_price_4": 0,
+                "transport_type": 0,
+                "from_qty": 1,
+                "to_qty": 99999
+            },
+            {
+                "sale_type": 0,
+                "unit": "แผ่น",
+                "tax_type": 1,
+                "sale_price_1": 15,
+                "sale_price_2": 15,
+                "sale_price_3": 0,
+                "sale_price_4": 0,
+                "transport_type": 1,
+                "from_qty": 1,
+                "to_qty": 99999
+            },
+            {
+                "sale_type": 1,
+                "unit": "แผ่น",
+                "tax_type": 1,
+                "sale_price_1": 15,
+                "sale_price_2": 15,
+                "sale_price_3": 0,
+                "sale_price_4": 0,
+                "transport_type": 1,
+                "from_qty": 1,
+                "to_qty": 99999
+            }
+        ],
+        "tax_type": "1",
+        "weight": 0
+    }
+}
+```
+
