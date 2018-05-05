@@ -899,3 +899,349 @@ Response : {
 }
 ```
 
+## API เพิ่มใบสั่งขาย
+
+```
+Url: http://venus.nopadol.com:3000
+Path : saleorder
+Method : POST
+Payload : {  
+   "doc_no":"S01-SHV6105-0304",
+   "doc_date":"2018-05-05T00:00:00Z",
+   "bill_type":0,
+   "tax_type":1,
+   "cust":{  
+      "ar_id":1327094,
+      "ar_code":" A17105",
+      "ar_name":"คุณภธิณ ฉายประดิษฐ์",
+      "ar_bill_address":"67/105 ม.3  ต.สันกำแพง อ.สันกำแพง จ.เชียงใหม่ 50130",
+      "ar_telephone":"081-9571859"
+   },
+   "sale":{  
+      "sale_id":90514,
+      "sale_code":"00",
+      "sale_name":"นายเสือ"
+   },
+   "depart_code":"",
+   "credit_day":1,
+   "due_date":"2018-04-28T00:00:00Z",
+   "delivery_day":7,
+   "delivery_date":"2018-05-04T00:00:00Z",
+   "tax_rate":7,
+   "is_confirm":0,
+   "my_description":"555|556",
+   "bill_status":0,
+   "so_status":1,
+   "holding_status":0,
+   "sum_of_item_amount":540,
+   "discount_word":"0.00",
+   "discount_amount":0,
+   "after_discount_amount":540,
+   "before_tax_amount":504.67,
+   "tax_amount":35.33,
+   "total_amount":540,
+   "net_amount":540,
+   "is_cancel":0,
+   "is_condition_send":0,
+   "job_id":"",
+   "creator_id":0,
+   "creator_code":"",
+   "creator_date_time":"2018-05-05T01:50:51Z",
+   "editor_id":0,
+   "editor_code":"",
+   "editor_date_time":"",
+   "cancel_id":0,
+   "cancel_code":"",
+   "cancel_date_time":"",
+   "confirm_id":0,
+   "confirm_code":"",
+   "confirm_date_time":"",
+   "subs":[  
+      {  
+         "id":0,
+         "sale_order_id":133,
+         "doc_no":"S01-SHV6105-0303",
+         "doc_date":"2018-05-05T00:00:00Z",
+         "ar_id":1327094,
+         "sale_id":90514,
+         "depart_code":"",
+         "item_id":643,
+         "item_code":"0201105",
+         "bar_code":"0201105",
+         "item_name":"สีน้ำมัน TOA F-1105 กล. Autumn Rose",
+         "wh_code":"",
+         "shelf_code":"",
+         "qty":1,
+         "remain_qty":1,
+         "unit_code":"แกลลอน",
+         "price":525,
+         "discount_word_sub":"0.00",
+         "discount_amount_sub":0,
+         "amount":525,
+         "net_amount":525,
+         "home_amount":525,
+         "item_description":"",
+         "ref_no":"S01-QHV6105-0017",
+         "q_id":251,
+         "is_cancel":0,
+         "packing_rate_1":1,
+         "packing_rate_2":1,
+         "ref_line_number":1,
+         "line_number":0
+      },
+      {  
+         "id":0,
+         "sale_order_id":133,
+         "doc_no":"S01-SHV6105-0303",
+         "doc_date":"2018-05-05T00:00:00Z",
+         "ar_id":1327094,
+         "sale_id":90514,
+         "depart_code":"",
+         "item_id":163151,
+         "item_code":"[P]2102011",
+         "bar_code":"[P]2102011",
+         "item_name":"ครอบมุมลอนเล็ก (ช้าง) 15 องศา สีขาวDMG",
+         "wh_code":"",
+         "shelf_code":"",
+         "qty":1,
+         "remain_qty":1,
+         "unit_code":"แผ่น",
+         "price":15,
+         "discount_word_sub":"0.00",
+         "discount_amount_sub":0,
+         "amount":15,
+         "net_amount":15,
+         "home_amount":15,
+         "item_description":"",
+         "ref_no":"S01-QHV6105-0017",
+         "q_id":251,
+         "is_cancel":0,
+         "packing_rate_1":1,
+         "packing_rate_2":1,
+         "ref_line_number":0,
+         "line_number":1
+      }
+   ]
+}
+Response : {
+    "status": "success",
+    "data": "S01-SHV6105-0304"
+}
+```
+## API รายละเอียดของใบสั่งขาย
+```	
+Url: http://venus.nopadol.com:3000/
+Path : /saleorders/search?access_token=&doc_type=1&keyword=S01-SHV6105-0304
+Method : GET
+Response : {
+    "status": "success",
+    "data": {
+    "status": "success",
+    "data": [
+        {
+            "id": 136,
+            "doc_no": "S01-SHV6105-0304",
+            "doc_date": "2018-05-05T00:00:00Z",
+            "bill_type": 0,
+            "tax_type": 1,
+            "cust": {
+                "ar_id": 1327094,
+                "ar_code": " A17105",
+                "ar_name": "คุณภธิณ ฉายประดิษฐ์",
+                "ar_bill_address": "67/105 ม.3  ต.สันกำแพง อ.สันกำแพง จ.เชียงใหม่ 50130",
+                "ar_telephone": "081-9571859"
+            },
+            "sale": {
+                "sale_id": 90514,
+                "sale_code": "00",
+                "sale_name": "นายเสือ"
+            },
+            "depart_code": "",
+            "credit_day": 0,
+            "due_date": "",
+            "delivery_day": 0,
+            "delivery_date": "",
+            "tax_rate": 0,
+            "is_confirm": 0,
+            "my_description": "555|556",
+            "bill_status": 0,
+            "so_status": 0,
+            "holding_status": 0,
+            "sum_of_item_amount": 0,
+            "discount_word": "",
+            "discount_amount": 0,
+            "after_discount_amount": 0,
+            "before_tax_amount": 0,
+            "tax_amount": 0,
+            "total_amount": 540,
+            "net_amount": 0,
+            "is_cancel": 0,
+            "is_condition_send": 0,
+            "job_id": "",
+            "creator_id": 0,
+            "creator_code": "",
+            "creator_date_time": "",
+            "editor_id": 0,
+            "editor_code": "",
+            "editor_date_time": "",
+            "cancel_id": 0,
+            "cancel_code": "",
+            "cancel_date_time": "",
+            "confirm_id": 0,
+            "confirm_code": "",
+            "confirm_date_time": "",
+            "subs": [
+                {
+                    "id": 0,
+                    "sale_order_id": 136,
+                    "doc_no": "S01-SHV6105-0304",
+                    "doc_date": "2018-05-05T00:00:00Z",
+                    "ar_id": 1327094,
+                    "sale_id": 90514,
+                    "depart_code": "",
+                    "item_id": 643,
+                    "item_code": "0201105",
+                    "bar_code": "0201105",
+                    "item_name": "สีน้ำมัน TOA F-1105 กล. Autumn Rose",
+                    "wh_code": "",
+                    "shelf_code": "",
+                    "qty": 1,
+                    "remain_qty": 1,
+                    "unit_code": "แกลลอน",
+                    "price": 525,
+                    "discount_word_sub": "0.00",
+                    "discount_amount_sub": 0,
+                    "amount": 525,
+                    "net_amount": 0,
+                    "home_amount": 0,
+                    "item_description": "",
+                    "ref_no": "S01-QHV6105-0017",
+                    "q_id": 0,
+                    "is_cancel": 0,
+                    "packing_rate_1": 1,
+                    "packing_rate_2": 1,
+                    "ref_line_number": 1,
+                    "line_number": 0
+                },
+                {
+                    "id": 0,
+                    "sale_order_id": 136,
+                    "doc_no": "S01-SHV6105-0304",
+                    "doc_date": "2018-05-05T00:00:00Z",
+                    "ar_id": 1327094,
+                    "sale_id": 90514,
+                    "depart_code": "",
+                    "item_id": 163151,
+                    "item_code": "[P]2102011",
+                    "bar_code": "[P]2102011",
+                    "item_name": "ครอบมุมลอนเล็ก (ช้าง) 15 องศา สีขาวDMG",
+                    "wh_code": "",
+                    "shelf_code": "",
+                    "qty": 1,
+                    "remain_qty": 1,
+                    "unit_code": "แผ่น",
+                    "price": 15,
+                    "discount_word_sub": "0.00",
+                    "discount_amount_sub": 0,
+                    "amount": 15,
+                    "net_amount": 0,
+                    "home_amount": 0,
+                    "item_description": "",
+                    "ref_no": "S01-QHV6105-0017",
+                    "q_id": 0,
+                    "is_cancel": 0,
+                    "packing_rate_1": 1,
+                    "packing_rate_2": 1,
+                    "ref_line_number": 0,
+                    "line_number": 1
+                }
+            ]
+        }
+    ]
+}
+```
+## API แก้ไขใบสั่งขาย
+```	
+Url: http://venus.nopadol.com:3000
+Path : /saleorder
+Method : PUT
+Payload : {  
+   "id":80,
+   "doc_no":"S01-SHV6010-0003",
+   "doc_date":"2017-10-19T00:00:00.000Z",
+   "bill_type":0,
+   "tax_type":1,
+   "cust":{  
+      "ar_code":"56163",
+      "ar_name":"คุณเอกชัย  จันต๊ะไพร",
+      "ar_telephone":"082-6298210"
+   },
+   "sale":{  
+      "sale_code":"41054",
+      "sale_name":"สาธิต โฉมวัฒนา"
+   },
+   "depart_code":"",
+   "credit_day":0,
+   "due_date":"2017/10/19",
+   "delivery_day":1,
+   "delivery_date":"2017/10/19",
+   "tax_rate":7,
+   "is_confirm":0,
+   "my_description":"trd",
+   "bill_status":0,
+   "so_status":1,
+   "holding_status":0,
+   "sum_of_item_amount":100,
+   "discount_word":"0.00",
+   "discount_amount":0,
+   "after_discount_amount":100,
+   "before_tax_amount":93.46,
+   "tax_amount":6.54,
+   "total_amount":100,
+   "net_amount":100,
+   "is_cancel":0,
+   "is_condition_send":0,
+   "creator_id":0,
+   "creator_code":"",
+   "subs":[  
+      {  
+         "item_id":1708,
+         "item_code":"2120250",
+         "bar_code":"",
+         "item_name":"น้ำยาเชื่อมท่อ PVC 250 กรัม",
+         "wh_code":"S1-B",
+         "shelf_code":"-",
+         "qty":1,
+         "remain_qty":1,
+         "unit_code":"กล่อง",
+         "price":100,
+         "discount_amount_sub":0,
+         "amount":100,
+         "net_amount":100,
+         "home_amount":100,
+         "item_description":"",
+         "q_id":0,
+         "is_cancel":0,
+         "packing_rate_1":20,
+         "packing_rate_2":1,
+         "ref_line_number":0,
+         "line_number":0
+      }
+   ]
+}
+Response :  {
+    "status": "success",
+    "data": ""
+}
+``` 
+
+## API Transfer จาก ใบเสนอราคา ไป ใบสั่งขาย
+```	
+Url: http://venus.nopadol.com:3000
+Path : /quotation/genso?access_token=&so_status=1&doc_no=S01-QHV6105-0013
+Method : GET
+Response :  {
+    "status": "success",
+    "data": "S01-SHV6105-0306"
+}
+```
