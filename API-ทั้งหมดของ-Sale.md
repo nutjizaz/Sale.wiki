@@ -650,7 +650,7 @@ Response : {
     "status": "success",
     "data": "Cancel is complete"
 }
-``` http://venus.nopadol.com:3000/quotation/approve
+``` 
 
 ## API อนุมัติใบเสนอราคา
 
